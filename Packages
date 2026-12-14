@@ -1,0 +1,17 @@
+Package: local.houlin.lanlink.direct
+Name: LanLink Direct
+Version: 0.2.4-1
+Architecture: iphoneos-arm
+Description: iOS 6 standalone subscription and tunnel client, with Senko 4.5.0 core
+Maintainer: LanLink
+Author: LanLink and Senko contributors
+Section: Networking
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Conflicts: com.senko.daemon
+Homepage: https://lanlink-direct-cydia.swirlingridge4.chatgpt.site/
+Filename: ./LanLink-Direct-iOS6-armv7-0.2.4-1.deb
+Size: 2466320
+MD5sum: 5fc1cf52fb7f5e57921b7386b94a2688
+SHA1: 6396a090c0b7a85bebc0d37db448fa5235a38b2e
+SHA256: 1a14dbba66db2d8ca8ca0f53cc8ff6d07477456f53dca24ec2f6184ca92f3a4d
+

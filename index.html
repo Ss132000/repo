@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小桥直连 · LanLink Direct</title>
+  <style>
+    body { margin: 0; background: #eaf0f1; color: #153137; font: 16px/1.6 -apple-system, "Helvetica Neue", sans-serif; }
+    main { max-width: 620px; margin: 0 auto; padding: 52px 20px 36px; }
+    h1, h2, p { margin: 0 0 12px; }
+    h1 { font-size: 37px; line-height: 1.15; }
+    h2 { font-size: 23px; }
+    .subtitle { color: #3c5e63; margin-bottom: 26px; }
+    .icon { float: right; margin-left: 14px; border-radius: 14px; }
+    .card { clear: both; padding: 22px; margin-bottom: 14px; border: 1px solid #c9d9db; border-radius: 15px; background: #fff; }
+    a { color: #126265; }
+    .url { display: block; padding: 10px 12px; border-radius: 5px; background: #eaf2f2; overflow-wrap: anywhere; word-wrap: break-word; }
+    .actions { margin: 16px 0 0; }
+    .actions a { display: inline-block; margin-right: 14px; }
+    .fine { color: #475f63; }
+    ol { padding-left: 23px; margin: 12px 0; }
+    @media (max-width: 420px) {
+      main { padding-top: 30px; }
+      .card { padding: 16px; }
+      h1 { font-size: 31px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="CydiaIcon.png" alt="" width="57" height="57">
+    <h1>小桥直连</h1>
+    <p class="subtitle">LanLink Direct · iPhone 4s / iOS 6 · 0.2.4-1</p>
+    <section class="card">
+      <h2>在 Cydia 安装</h2>
+      <ol>
+        <li>在已越狱的 iPhone 上打开 Cydia，进入「管理 → 软件源 → 编辑 → 添加」。</li>
+        <li>输入下面的地址，打开此源，安装 <strong>LanLink Direct</strong>。</li>
+        <li>打开「小桥直连」，导入自己的订阅或节点。已有订阅的用户升级后请刷新一次。</li>
+      </ol>
+      <a class="url" id="repo-url" href="./">复制本页地址</a>
+      <script>(function () {
+          var link = document.getElementById('repo-url');
+          link.textContent = link.href;
+      }());</script>
+      <p class="actions"><a href="LanLink-Direct-iOS6-armv7-0.2.4-1.deb">下载 DEB</a><a href="source.html">对应源码与校验值</a></p>
+    </section>
+    <section lang="en" class="card">
+      <h2>Install in Cydia</h2>
+      <p>On a jailbroken iPhone running iOS 6, open <strong>Manage → Sources → Edit → Add</strong>. Enter the URL above, then install <strong>LanLink Direct</strong>.</p>
+      <p>Use your own subscription URL or node QR code. No subscription or proxy server is included. If your Cydia build cannot open HTTPS sources, the DEB is available above.</p>
+    </section>
+    <p class="fine">网络核心基于 <a href="https://github.com/sqmrak/senko/tree/v4.5.0-stable">Senko 4.5.0</a>。发布包按 GPLv3 分发。</p>
+  </main>
+</body>
+</html>

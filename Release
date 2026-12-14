@@ -1,0 +1,21 @@
+Origin: LanLink Direct
+Label: LanLink Direct
+Suite: stable
+Version: 1.0
+Codename: ios6
+Architectures: iphoneos-arm
+Components: main
+Description: LanLink Direct for jailbroken iOS 6
+Date: Mon, 14 Dec 2026 14:58:25 GMT
+MD5Sum:
+ a2460e1acbe473ffa8687b768e8f8815 633 Packages
+ 09d89fb75a0cbd918dd62d8816b9701d 501 Packages.bz2
+ ffd8100df9c7fecd93bb9390468e7ad3 448 Packages.gz
+SHA1:
+ a601f63224f01a56a5c740fafec1dc876f0896dd 633 Packages
+ dd113091c11f7df0ac1557f3d536a4e1fa5c0cf2 501 Packages.bz2
+ d75ff3756683a22b769fe1276d4e0392cb1415f9 448 Packages.gz
+SHA256:
+ 501ed410ba5feb19e6c26b20bea857f97aea92b08d17e7ffe572bc8f0010f371 633 Packages
+ e0216298b5243f3b99514ce58a180a43c652e67c8110c33f15279b0147ddba05 501 Packages.bz2
+ ad78aedb08a3c3b00a20cd00ad1c98b3b9f30032f6538220cdb48797d9dc1644 448 Packages.gz
